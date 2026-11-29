@@ -48,7 +48,7 @@ Das Quellpaket verwendet Xcode/Command Line Tools und macOS-SDK. `./scripts/buil
 
 Datei: `SnapShift-1.0.0-beta.3-Mac.dmg` · Release-Tag: `snapshift-v1.0.0-beta.3`.
 
-[DMG herunterladen](https://github.com/PwnedG0blin/PwnedG0blin/releases/download/snapshift-v1.0.0-beta.3/SnapShift-1.0.0-beta.3-Mac.dmg) · [Veröffentlichte Beta 3 mit Quellpaket und Prüfsummen](https://github.com/PwnedG0blin/PwnedG0blin/releases/tag/snapshift-v1.0.0-beta.3) · [Neue Releases](https://github.com/PwnedG0blin/SnapShift/releases). Der ursprüngliche Release bleibt während des Umzugs verfügbar.
+[DMG herunterladen](https://github.com/PwnedG0blin/SnapShift/releases/download/snapshift-v1.0.0-beta.3/SnapShift-1.0.0-beta.3-Mac.dmg) · [Veröffentlichte Beta 3 mit Quellpaket und Prüfsummen](https://github.com/PwnedG0blin/SnapShift/releases/tag/snapshift-v1.0.0-beta.3) · [Neue Releases](https://github.com/PwnedG0blin/SnapShift/releases). Alle Downloads sind jetzt im eigenständigen SnapShift-Repository verfügbar.
 
 ## Support und Lizenz
 [Fehler melden](https://github.com/PwnedG0blin/SnapShift/issues) · [Support](https://pwnedg0blin.pages.dev/support). Bitte private Dateinamen und Diagnosedaten vor dem Teilen entfernen.

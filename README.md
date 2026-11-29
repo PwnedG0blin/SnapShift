@@ -12,9 +12,9 @@
 
 ## Download
 
-[Download Universal DMG](https://github.com/PwnedG0blin/PwnedG0blin/releases/download/snapshift-v1.0.0-beta.3/SnapShift-1.0.0-beta.3-Mac.dmg) · [Published Beta 3 with source archive and checksums](https://github.com/PwnedG0blin/PwnedG0blin/releases/tag/snapshift-v1.0.0-beta.3)
+[Download Universal DMG](https://github.com/PwnedG0blin/SnapShift/releases/download/snapshift-v1.0.0-beta.3/SnapShift-1.0.0-beta.3-Mac.dmg) · [Published Beta 3 with source archive and checksums](https://github.com/PwnedG0blin/SnapShift/releases/tag/snapshift-v1.0.0-beta.3)
 
-The original release remains available during the move to this standalone repository. Future releases will appear in [Releases](https://github.com/PwnedG0blin/SnapShift/releases).
+All current and future releases are available in [Releases](https://github.com/PwnedG0blin/SnapShift/releases).
 
 ## About
 
@@ -48,7 +48,7 @@ On macOS with Xcode / Command Line Tools, run `./scripts/build.sh`. See [English
 
 HDR behalten. Einfach teilen. SnapShift erstellt automatisch lokale PNG-/JPG-Teilen-Kopien neuer HEIC-/HEIF-Dateien auf dem Schreibtisch. Das HDR-Original bleibt erhalten. Kostenlos, ohne Cloud oder Telemetrie.
 
-[Deutsche Anleitung](README.de.md) · [DMG herunterladen](https://github.com/PwnedG0blin/PwnedG0blin/releases/download/snapshift-v1.0.0-beta.3/SnapShift-1.0.0-beta.3-Mac.dmg)
+[Deutsche Anleitung](README.de.md) · [DMG herunterladen](https://github.com/PwnedG0blin/SnapShift/releases/download/snapshift-v1.0.0-beta.3/SnapShift-1.0.0-beta.3-Mac.dmg)
 
 ## Support & license
 
